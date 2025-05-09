@@ -73,57 +73,6 @@ class Calls
 
 
 
-## Regular Expression Extractors
-
-If the data is a string consisting of multiple values, you can use regexp extractors to read the properties into your model.
-
-On the `VOM\Model` attribute the regexp extractor should have named subpattern matching the property accessors.
-
-```php
-use Zolex\VOM\Mapping as VOM;
-
-#[VOM\Model(extractor: '/^(?<filename>.+),tag:(?<tag>.*),description:(?<text>.*)/')]
-class RegexpExtractorModel
-{
-    #[VOM\Property]
-    public string $filename;
-    
-    #[VOM\Property]
-    public string $tag;
-    
-    #[VOM\Property]
-    public string $text;
-}
-```
-
-```php
-$model = $objectMapper->denormalize('image1.jpg,tag:foobar,description:source data is shit', RegexpExtractorModel::class);
-```
-
-On the `VOM\Property` attribute the regexp extractor must have exactly one subpattern to extract the data.
-
-```php
-use Zolex\VOM\Mapping as VOM;
-
-#[VOM\Model]
-class RegexpExtractorProperty
-{
-    #[VOM\Property(extractor: '/^([^,]+)/')]
-    public string $filename;
-    
-    #[VOM\Property(extractor: '/tag:([^,]+)/')]
-    public string $tag;
-    
-    #[VOM\Property(
-        map: ['visible' => true, 'hidden' => false],
-        extractor: '/visibility:(visible|hidden)/'
-    )]
-    public bool $isVisible;
-```
-
-```php
-$model = $objectMapper->denormalize('image1.jpg,tag:foobar,visibility:hidden', RegexpExtractorProperty::class);
-```
 
 ## Scenarios
 
