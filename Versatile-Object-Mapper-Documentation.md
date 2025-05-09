@@ -1,46 +1,6 @@
 
 
-### Normalizer Methods
 
-Similar to the denormalizer methods, also normalizer methods can be configured to be called during normalization. These methods must not have any required arguments. 
-Normalizer methods must be prefixed with `get`, `has`, `is` or `normalize`. Groups can be added on normalizer methods with the first three prefixes (virtual property) or on the related property when using the `normalize` prefix.
-
-Without an accessor, the normalizer must return an array which is merged into the normalized data. So the keys of that returned array will be the keys in the normalized output.
-
-```php
-use Symfony\Component\Serializer\Attribute\Groups;
-use Zolex\VOM\Mapping as VOM;
-
-#[VOM\Model]
-class Calls
-{
-    #[VOM\Normalizer]
-    public function normalizeData(): array
-    {
-        return [
-            'normalized_key' => 'something',
-            'another_key' => 123,
-        ]
-    }
-}
-```
-
-If a normalizer has an accessor, the return value can be anything and VOM will put it at the given path.
-
-```php
-use Symfony\Component\Serializer\Attribute\Groups;
-use Zolex\VOM\Mapping as VOM;
-
-#[VOM\Model]
-class Calls
-{
-    #[VOM\Normalizer(accessor: '[path][in][output]')]
-    public function getAnything(): mixed
-    {
-        return 'anything, even an object or array';
-    }
-}
-```
 
 ### Custom serialization
 
