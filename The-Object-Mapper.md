@@ -1,4 +1,6 @@
-## Plain old PHP
+## Obtain an ObjectMapper instance
+
+### Plain old PHP
 
 Without a framework, you can construct the mapper yourself or simply use the included factory.
 Also see the [plain php example](https://github.com/zolex/vom-examples/tree/main/without-framework).
@@ -8,7 +10,7 @@ You can pass the `create()` method any `\Psr\Cache\CacheItemPoolInterface` to ca
 $objectMapper = \Zolex\VOM\Serializer\Factory\VersatileObjectMapperFactory::create();
 ```
 
-## Laravel
+### Laravel
 
 In Laravel the `VersatileObjectMapper` is registered for dependency injection. Also see the [Laravel example with Dependency Injection](https://github.com/zolex/vom-examples/tree/main/laravel).
 
@@ -35,7 +37,7 @@ $objectMapper = resolve(VersatileObjectMapper::class);
 $objectMapper = app(VersatileObjectMapper::class);
 ```
 
-## Symfony
+### Symfony
 
 In symfony framework you should use dependency injection to gain access to the preconfigured object mapper service. Also see the [Symfony example](https://github.com/zolex/vom-examples/tree/main/symfony-framework).
 The recommended way to use it is by type-hinting Symfony's `SerializerInterface` or `VersatileObjectMapper`.
@@ -81,3 +83,48 @@ class AnySymfonyService
 
 > [!TIP]
 > The `PropertyInfoExtractorFactory` creates a default set of extractors utilizing Reflection and PhpDoc. Several other extractors are available in Symfony, such as PHPStan and Doctrine. You can also write a custom extractor to give VOM additional information on your model's properties.
+
+## Execute a mapping
+
+### Denormalization
+
+Denormalization is the process of mapping arbitrary, untyped data to strictly typed models. Other well known synonyms for this process are hydration or transformation.
+
+If your data already is an array you can call the `denormalize()` method on the mapper to create a model instance from it.
+
+```php
+$person = $objectMapper->denormalize($data, Person::class);
+```
+
+### Normalization
+
+Normalization is VOM's process of mapping a strictly typed model to an arbitrary array with eventually untyped or at least not strictly typed values.
+
+If you need a native php array representation of your model you can call the `normalize()` method and pass it your model.
+
+```php
+$array = $objectMapper->normalize($personModel);
+```
+
+If you need it converted to an object, use VOM's static `toObject()` method and pass it the normalization result.
+This is not simply casting, but recursively converts the whole data structure to an `stdClass`, just leaving indexed, sequential arrays intact.
+
+```php
+$object = \Zolex\VOM\Serializer\VersatileObjectMapper::toObject($array);
+```
+
+### Deserialization
+
+VOM can process several kinds of serialized data, such as JSON or XML. To create a model instance from the string, simply call the `deserialize()` method on the mapper.
+
+```php
+$person = $objectMapper->deserialize($jsonString, Person::class);
+```
+
+### Serialization
+
+To create a string representation of a model, such as JSON, you can call the `serialize()` method on the object mapper.
+
+```php
+$jsonString = $objectMapper->serialize($personModel, 'json'); // json is the default
+```
