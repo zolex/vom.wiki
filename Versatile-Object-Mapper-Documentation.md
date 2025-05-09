@@ -1,5 +1,3 @@
-# Versatile Object Mapper Documentation
-
 [![Release](https://github.com/zolex/vom/workflows/Release/badge.svg)](https://github.com/zolex/vom/actions)
 ![Version](https://img.shields.io/packagist/v/zolex/vom)
 [![Integration](https://github.com/zolex/vom/workflows/Integration/badge.svg)](https://github.com/zolex/vom/actions)
