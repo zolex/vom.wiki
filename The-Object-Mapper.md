@@ -1,4 +1,4 @@
-## Obtain an ObjectMapper instance
+## ObjectMapper instance
 
 ### Plain old PHP
 
