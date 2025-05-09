@@ -14,52 +14,6 @@
 
 The Versatile Object Mapper - or in short VOM - is a PHP library to transform any data structure into strictly typed models, by simply adding PHP attributes to existing classes.
 
-<!-- toc -->
-
-- [The Object Mapper](#the-object-mapper)
-  * [Without Framework](#plain-old-php)
-  * [Laravel Framework](#laravel-framework)
-  * [Symfony Framework](#symfony-framework)
-  * [Denormalization](#denormalization)
-  * [Normalization](#normalization)
-  * [Deserialization](#deserialization)
-  * [Serialization](#serialization)
-- [Attribute Configuration](#attribute-configuration)
-  * [The Accessor](#the-accessor)
-  * [Constructor Arguments](#constructor-arguments)
-  * [Constructor Property Promotion](#constructor-property-promotion)
-  * [Factory Methods](#factory-methods)
-    + [Factory in another class](#factory-in-another-class)
-  * [Denormalizer Methods](#denormalizer-methods)
-  * [Normalizer Methods](#normalizer-methods)
-  * [Custom serialization](#custom-serialization)
-  * [Method Dependencies](#method-dependencies)
-  * [Disable Nesting](#disable-nesting)
-  * [Root flag](#root-flag)
-  * [Collections](#collections)
-    + [Native Array Collections](#native-array-collections)
-    + [ArrayAccess Collections](#arrayaccess-collections)
-    + [Doctrine Collections](#doctrine-collections)
-    + [Denormalize a Collection](#denormalize-a-collection)
-  * [Collection of Collections](#collection-of-collections)
-  * [Data Types](#data-types)
-    + [Strict Types](#strict-types)
-    + [Union Types](#union-types)
-    + [Booleans](#booleans)
-    + [DateTime](#datetime)
-  * [Value Map](#value-map)
-  * [Scenarios](#scenarios)
-  * [Regular Expression Extractors](#regular-expression-extractors)
-- [Interfaces and Abstract Classes](#interfaces-and-abstract-classes)
-- [Context](#context)
-  * [Skip Null Values](#skip-null-values)
-  * [Disable Type Enforcement](#disable-type-enforcement)
-  * [Object to Populate](#object-to-populate)
-  * [Groups](#groups)
-  * [Circular References](#circular-references)
-
-<!-- tocstop -->
-
 ## The Object Mapper
 
 ### Plain old PHP
