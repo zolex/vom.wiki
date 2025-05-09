@@ -14,7 +14,7 @@
 
 The Versatile Object Mapper - or in short VOM - is a PHP library to transform any data structure into strictly typed models, by adding PHP attributes to existing classes, inspired by doctrine and API-Platform.
 
-## Documentation
+## Topic Overview
 
 [01. The ObjectMapper](https://github.com/zolex/vom/wiki/01.-The-Object-Mapper) \
 [02. Property Attribute](https://github.com/zolex/vom/wiki/02.-Property-Attribute) \
