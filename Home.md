@@ -12,7 +12,7 @@
 ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
 
 
-The Versatile Object Mapper - or in short VOM - is a PHP library to transform any data structure into strictly typed models, by adding PHP attributes to existing classes, inspired by doctrine and API-Platform.
+The Versatile Object Mapper - or in short VOM - is a PHP library to transform any data structure into strictly typed models, by adding PHP 8 attributes to model classes. It is heavily inspired by Symfony, Doctrine and API-Platform.
 
 ## Topic Overview
 
