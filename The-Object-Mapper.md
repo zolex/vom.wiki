@@ -1,4 +1,4 @@
-## ObjectMapper instance
+## Get the OjectMapper
 
 ### Plain old PHP
 
@@ -84,7 +84,7 @@ class AnySymfonyService
 > [!TIP]
 > The `PropertyInfoExtractorFactory` creates a default set of extractors utilizing Reflection and PhpDoc. Several other extractors are available in Symfony, such as PHPStan and Doctrine. You can also write a custom extractor to give VOM additional information on your model's properties.
 
-## Execute a mapping
+## Run the ObjectMapper
 
 ### Denormalization
 
