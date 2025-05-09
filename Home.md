@@ -19,7 +19,7 @@ The Versatile Object Mapper - or in short VOM - is a PHP library to transform an
 [01. The ObjectMapper](https://github.com/zolex/vom/wiki/01.-The-Object-Mapper) \
 [02. Property Attribute](https://github.com/zolex/vom/wiki/02.-Property-Attribute) \
 [03. Disable Nesting](https://github.com/zolex/vom/wiki/03.-Disable-Nesting) \
-[04. Root Flag](https://github.com/zolex/vom/wiki/04.-Root-flag) \
+[04. Root and Relative Accessor](https://github.com/zolex/vom/wiki/04.-Root-and-Relative-Accessor) \
 [05. Data Types](https://github.com/zolex/vom/wiki/05.-Data-Types) \
 [06. Collections](https://github.com/zolex/vom/wiki/06.-Collections) \
 [07. Constructor Arguments](https://github.com/zolex/vom/wiki/07.-Constructor-Arguments) \
