@@ -16,7 +16,20 @@ The Versatile Object Mapper - or in short VOM - is a PHP library to transform an
 
 ## Documentation
 
-[1. The ObjectMapper](/zolex/vom/wiki/1.-The-Object-Mapper) \
-[2. The Property Attribute](/zolex/vom/wiki/2.-The-Property-Attribute) \
-[3. Disable Nesting](/zolex/vom/wiki/3.-Disable-Nesting) \
-[4. Root Flag](/zolex/vom/wiki/4.-Root-Flag)
+[01. The ObjectMapper](https://github.com/zolex/vom/wiki/01.-The-Object-Mapper) \
+[02. Property Attribute](https://github.com/zolex/vom/wiki/02.-Property-Attribute) \
+[03. Disable Nesting](https://github.com/zolex/vom/wiki/03.-Disable-Nesting) \
+[04. Root Flag](https://github.com/zolex/vom/wiki/04.-Root-flag) \
+[05. Data Types](https://github.com/zolex/vom/wiki/05.-Data-Types) \
+[06. Collections](https://github.com/zolex/vom/wiki/06.-Collections) \
+[07. Constructor Arguments](https://github.com/zolex/vom/wiki/07.-Constructor-Arguments) \
+[08. Factories](https://github.com/zolex/vom/wiki/08.-Factories) \
+[09. Denormalizer Methods](https://github.com/zolex/vom/wiki/09.-Denormalizer-Methods) \
+[10. Normalizer Methods](https://github.com/zolex/vom/wiki/10.-Normalizer-Methods) \
+[11. Method Dependencies](https://github.com/zolex/vom/wiki/11.-Method-Dependencies) \
+[12. RegExp Extractors](https://github.com/zolex/vom/wiki/12.-RegExp-Extractors) \
+[13. Serialized Argument](https://github.com/zolex/vom/wiki/13.-Serialized-Argument) \
+[14. Consistency](https://github.com/zolex/vom/wiki/14.-Consistency) \
+[15. Scenarios](https://github.com/zolex/vom/wiki/15.-Scenarios) \
+[16. Interfaces and Abstract Classes](https://github.com/zolex/vom/wiki/16.-Interfaces-and-Abstract-Classes) \
+[17. Context](https://github.com/zolex/vom/wiki/17.-Context)
