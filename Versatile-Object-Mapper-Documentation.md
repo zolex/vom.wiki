@@ -1,45 +1,4 @@
-### Denormalization
 
-Denormalization is the process of mapping arbitrary, untyped data to strictly typed models. Other well known synonyms for this process are hydration or transformation.
-
-If your data already is an array you can call the `denormalize()` method on the mapper to create a model instance from it.
-
-```php
-$person = $objectMapper->denormalize($data, Person::class);
-```
-
-### Normalization
-
-Normalization is VOM's process of mapping a strictly typed model to an arbitrary array with eventually untyped or at least not strictly typed values.
-
-If you need a native php array representation of your model you can call the `normalize()` method and pass it your model.
-
-```php
-$array = $objectMapper->normalize($personModel);
-```
-
-If you need it converted to an object, use VOM's static `toObject()` method and pass it the normalization result.
-This is not simply casting, but recursively converts the whole data structure to an `stdClass`, just leaving indexed, sequential arrays intact.
-
-```php
-$object = \Zolex\VOM\Serializer\VersatileObjectMapper::toObject($array);
-```
-
-### Deserialization
-
-VOM can process several kinds of serialized data, such as JSON or XML. To create a model instance from the string, simply call the `deserialize()` method on the mapper.
-
-```php
-$person = $objectMapper->deserialize($jsonString, Person::class);
-```
-
-### Serialization
-
-To create a string representation of a model, such as JSON, you can call the `serialize()` method on the object mapper.
-
-```php
-$jsonString = $objectMapper->serialize($personModel, 'json'); // json is the default
-```
 
 ## Attribute Configuration
 
