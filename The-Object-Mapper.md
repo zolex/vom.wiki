@@ -8,7 +8,7 @@ You can pass the `create()` method any `\Psr\Cache\CacheItemPoolInterface` to ca
 $objectMapper = \Zolex\VOM\Serializer\Factory\VersatileObjectMapperFactory::create();
 ```
 
-## Laravel Framework
+## Laravel
 
 In Laravel the `VersatileObjectMapper` is registered for dependency injection. Also see the [Laravel example with Dependency Injection](https://github.com/zolex/vom-examples/tree/main/laravel).
 
@@ -35,7 +35,7 @@ $objectMapper = resolve(VersatileObjectMapper::class);
 $objectMapper = app(VersatileObjectMapper::class);
 ```
 
-## Symfony Framework
+## Symfony
 
 In symfony framework you should use dependency injection to gain access to the preconfigured object mapper service. Also see the [Symfony example](https://github.com/zolex/vom-examples/tree/main/symfony-framework).
 The recommended way to use it is by type-hinting Symfony's `SerializerInterface` or `VersatileObjectMapper`.
