@@ -2,68 +2,7 @@
 
 
 
-### Custom serialization
 
-The normalizer attribute can be added on the `__toString()` method. Note that in this case it must be the only normalizer on the model and return a string representation of the object.
-
-See [Serialized Objects](#serialized-objects) to implement the equivalent denormalizer.
-
-```php
-use Symfony\Component\Serializer\Attribute\Groups;
-use Zolex\VOM\Mapping as VOM;
-
-#[VOM\Model]
-class SerializedObject
-{
-    public int $id;
-    public string $name;
-
-    #[VOM\Normalizer]
-    public function __toString(): string
-    {
-        return $this->id . ':' . $this->name;
-    }
-}
-```
-
-> [!CAUTION]
-> It is possible to normalize data and denormalize a model while maintaining the exact same results, no matter how often you repeat this process.
-> If this is one of your requirements, and you are using Normalizer and Denormalizer methods, you have to be careful how you store the injected data
-> and how you return it, so that the results are matching.
-
-Here is a short example. Note, that the keys and structure returned from the normalizer method match the accessors from the denormalizer arguments.
-
-```php
-use Symfony\Component\Serializer\Attribute\Groups;
-use Zolex\VOM\Mapping as VOM;
-
-#[VOM\Model]
-class Calls
-{
-    private GenericModel $data;
-
-    #[VOM\Denormalizer]
-    public function setData(
-        #[VOM\Argument('[NESTED][ID_FOR_ONE]')]
-        int $id,
-        #[VOM\Argument('[NESTED][NAME_FOR_ONE]')]
-        string $name,
-    ): void {
-        $this->data = new GenericModel($id, $name);
-    }
-    
-    #[VOM\Normalizer]
-    public function getData(): array
-    {
-        return [
-            'NESTED' => [
-              'ID_FOR_ONE' => $this->data->getId(),
-              'NAME_FOR_ONE' => $this->data->getName(),
-           ],
-        ];
-    }
-}
-```
 
 
 
