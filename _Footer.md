@@ -1,1 +1,0 @@
-Continue reading [2. The Property Attribute](/zolex/vom/wiki/2.-The-Property-Attribute)
